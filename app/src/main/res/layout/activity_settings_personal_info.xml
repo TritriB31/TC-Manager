@@ -1,0 +1,187 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".settings.SettingsPersonalInfoActivity"
+    android:background="@color/background">
+
+
+    <ScrollView
+        android:id="@+id/scrollview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RelativeLayout
+                android:id="@+id/layout_infos"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50dp"
+                android:background="@color/background">
+
+
+                <TextView
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/txt_infos"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginRight="20dp"
+                    android:hint="Mes informations" />
+
+                <TextView
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/param_email"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_start"
+                    android:drawableRight="@drawable/baseline_keyboard_arrow_right_24"
+                    android:paddingLeft="10dp"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:drawableLeft="@drawable/baseline_email_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="10dp"
+                    android:layout_marginTop="5dp"
+                    android:hint="E-mail"
+                    android:layout_below="@+id/txt_infos" />
+
+                <TextView
+                    android:id="@+id/email"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/param_email"
+                    android:layout_alignBottom="@id/param_email"
+                    android:layout_alignRight="@id/param_email"
+                    android:textSize="16sp"
+                    android:textColor="@color/police"
+                    android:gravity="center"
+                    android:layout_marginRight="25dp"
+                    android:text="account@email.com"/>
+
+                <TextView
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/param_number"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_end"
+                    android:drawableRight="@drawable/baseline_keyboard_arrow_right_24"
+                    android:paddingLeft="10dp"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:drawableLeft="@drawable/baseline_smartphone_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="10dp"
+                    android:hint="N° de téléphone"
+                    android:layout_below="@+id/param_email" />
+
+                <TextView
+                    android:id="@+id/number"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/param_number"
+                    android:layout_alignBottom="@id/param_number"
+                    android:layout_alignRight="@id/param_number"
+                    android:textSize="16sp"
+                    android:textColor="@color/police"
+                    android:gravity="center"
+                    android:layout_marginRight="25dp"
+                    android:text="06 00 00 00 00"/>
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/layout_linked_account"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50dp"
+                android:layout_below="@+id/layout_infos"
+                android:background="@color/background">
+
+
+                <TextView
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/txt_linked_account"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginRight="20dp"
+                    android:hint="Mes comptes liés" />
+
+
+                <TextView
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/param_google"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_start"
+                    android:drawableRight="@drawable/baseline_keyboard_arrow_right_24"
+                    android:paddingLeft="10dp"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:drawableLeft="@drawable/google_logo"
+                    android:drawablePadding="10dp"
+                    android:hint="Google"
+                    android:layout_below="@+id/txt_linked_account" />
+
+                <TextView
+                    android:id="@+id/google"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/param_google"
+                    android:layout_alignBottom="@id/param_google"
+                    android:layout_alignRight="@id/param_google"
+                    android:textSize="16sp"
+                    android:textColor="@color/police"
+                    android:gravity="center"
+                    android:layout_marginRight="25dp"
+                    android:text="Nom Prénom"/>
+
+
+                <TextView
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/param_unlink_all"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_end"
+                    android:paddingLeft="10dp"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:drawableLeft="@drawable/baseline_link_off_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="10dp"
+                    android:hint="Délier tous les comptes externes"
+                    android:layout_below="@+id/param_google" />
+
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

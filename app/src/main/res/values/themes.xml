@@ -1,0 +1,35 @@
+<!-- res/values/themes.xml -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Thème de l'application - Mode Sombre -->
+    <style name="Base.Theme.GuardMyPass" parent="Theme.MaterialComponents.DayNight.Bridge">
+        <item name="colorPrimary">@color/transparent</item>
+        <item name="android:statusBarColor">@color/third</item>
+        <item name="colorButtonNormal">@color/black</item>
+        <item name="android:fontFamily">@font/jockey_one</item>
+        <item name="fontFamily">@font/jockey_one</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:ignore="NewApi">@android:color/transparent</item>
+        <item name="android:windowSplashScreenAnimationDuration" tools:ignore="NewApi">0</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:fitsSystemWindows">true</item> <!-- Eviter de superposer aux icons du smartphone -->
+
+
+
+
+    </style>
+
+    <!-- Thème sans ActionBar - Mode Sombre -->
+    <style name="Theme.GuardMyPass.NoActionBar" parent="Theme.GuardMyPass">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+    </style>
+
+
+
+    <!-- Thème pour les boîtes de dialogue -->
+    <style name="AlertDialogCustomTheme" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="android:background">@color/police_dark</item>
+        <item name="android:textColor">@color/police</item>
+    </style>
+
+</resources>

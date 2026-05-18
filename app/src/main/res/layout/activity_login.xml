@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/background"
+    tools:context=".LoginActivity">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:id="@+id/relative_base">
+
+                <TextView
+                    android:textSize="60dp"
+                    android:textStyle="bold"
+                    android:textColor="@color/primary"
+                    android:id="@+id/logotxt"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="70dp"
+                    android:text="Bienvenue"
+                    android:layout_centerHorizontal="true" />
+
+
+
+
+                <TextView
+                    android:id="@+id/txt_info_log"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:textColor="@color/secondary"
+                    android:textSize="17sp"
+                    android:text="Vous connecter permet d'enregistrer vos données pour les avoir partout !"
+                    android:layout_below="@id/logotxt"
+                    android:layout_marginTop="25dp"
+                    android:textStyle="bold"
+                    android:layout_marginRight="20dp"
+                    android:layout_marginLeft="20dp"
+                    android:gravity="center"
+                    android:layout_centerVertical="true"/>
+
+
+
+            </RelativeLayout>
+
+
+            <RelativeLayout
+                android:id="@+id/relative_choice_login"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_below="@id/relative_base"
+                android:layout_marginTop="2dp">
+
+
+                <Button
+                    android:id="@+id/btn_login_google"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginLeft="30dp"
+                    android:layout_marginTop="50dp"
+                    android:layout_marginRight="30dp"
+                    android:background="@drawable/ripple_effect_raised"
+                    android:drawableLeft="@drawable/google_logo"
+                    android:drawablePadding="10dp"
+                    android:padding="10dp"
+                    android:text="Se connecter avec Google"
+                    android:textAllCaps="false"
+                    android:textColor="@color/police_dark"
+                    android:textSize="15dp" />
+
+
+                <ProgressBar
+                    android:id="@+id/progress_btn_login_google"
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:layout_alignTop="@id/btn_login_google"
+                    android:layout_alignRight="@id/btn_login_google"
+                    android:layout_alignBottom="@id/btn_login_google"
+                    android:layout_marginRight="15dp"
+                    android:elevation="10dp"
+                    android:indeterminateTint="@color/police_dark"
+                    android:visibility="gone" />
+
+
+                <Button
+                    android:id="@+id/btn_login_number"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_below="@id/btn_login_google"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginLeft="30dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginRight="30dp"
+                    android:background="@drawable/ripple_effect_raised"
+                    android:drawableLeft="@drawable/baseline_smartphone_24"
+                    android:drawablePadding="10dp"
+                    android:padding="10dp"
+                    android:text="Se connecter avec un numéro"
+                    android:textAllCaps="false"
+                    android:textColor="@color/police_dark"
+                    android:textSize="15dp" />
+
+
+                <Button
+                    android:id="@+id/btn_login_email"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_below="@id/btn_login_number"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginLeft="30dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginRight="30dp"
+                    android:background="@drawable/ripple_effect_raised"
+                    android:drawableLeft="@drawable/baseline_email_24"
+                    android:drawablePadding="10dp"
+                    android:padding="10dp"
+                    android:text="Se connecter avec une adresse e-mail"
+                    android:textAllCaps="false"
+                    android:textColor="@color/police_dark"
+                    android:textSize="15dp" />
+
+
+                <View
+                    android:id="@+id/bar3"
+                    android:layout_width="170dp"
+                    android:layout_height="1dp"
+                    android:layout_below="@+id/btn_login_email"
+                    android:layout_alignParentLeft="true"
+                    android:layout_marginLeft="10dp"
+                    android:layout_marginTop="30dp"
+                    android:background="@color/secondary" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/bar4"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginTop="-10dp"
+                    android:text="Ou"
+                    android:textColor="@color/secondary"
+                    android:textStyle="bold" />
+
+                <View
+                    android:id="@+id/bar4"
+                    android:layout_width="170dp"
+                    android:layout_height="1dp"
+                    android:layout_below="@+id/btn_login_email"
+                    android:layout_alignParentRight="true"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginRight="10dp"
+                    android:background="@color/secondary" />
+
+                <Button
+                    android:id="@+id/btn_login_nop"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_below="@id/btn_login_email"
+                    android:layout_centerHorizontal="true"
+                    android:layout_marginLeft="30dp"
+                    android:layout_marginTop="60dp"
+                    android:layout_marginRight="30dp"
+                    android:background="@drawable/ripple_effect_raised"
+                    android:drawableLeft="@drawable/baseline_face_retouching_off_24"
+                    android:drawablePadding="10dp"
+                    android:padding="10dp"
+                    android:text="Ne pas se connecter"
+                    android:textAllCaps="false"
+                    android:textColor="@color/police_dark"
+                    android:textSize="15dp" />
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone"
+                android:id="@+id/relative_email_login"
+                android:layout_below="@id/relative_base">
+
+
+                <EditText
+                    android:textSize="15sp"
+                    android:textColorHint="@color/secondary"
+                    android:textColor="@color/secondary"
+                    android:id="@+id/edt_email"
+                    android:background="@drawable/edt_background"
+                    android:paddingLeft="10dp"
+                    android:paddingRight="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginLeft="30dp"
+                    android:layout_marginTop="50dp"
+                    android:layout_marginRight="30dp"
+                    android:drawableTint="@color/secondary"
+                    android:hint="E-mail"
+                    android:drawableLeft="@drawable/baseline_email_24"
+                    android:drawablePadding="10dp"
+                    android:inputType="textEmailAddress" />
+
+                <EditText
+                    android:textSize="15sp"
+                    android:textColorHint="@color/secondary"
+                    android:textColor="@color/secondary"
+                    android:id="@+id/edt_password"
+                    android:background="@drawable/edt_background"
+                    android:paddingLeft="10dp"
+                    android:paddingRight="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginLeft="30dp"
+                    android:layout_marginTop="15dp"
+                    android:layout_marginRight="30dp"
+                    android:hint="Mot de passe"
+                    android:drawableLeft="@drawable/baseline_key_24"
+                    android:drawablePadding="10dp"
+                    android:inputType="textPassword"
+                    android:layout_below="@+id/edt_email" />
+
+                <ImageView
+                    android:id="@+id/visibility"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="25dp"
+                    android:src="@drawable/baseline_visibility_24"
+                    android:layout_alignTop="@+id/edt_password"
+                    android:layout_alignRight="@+id/edt_password"
+                    android:layout_alignBottom="@+id/edt_password" />
+
+                <ImageView
+                    android:id="@+id/visibility_off"
+                    android:visibility="invisible"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginRight="25dp"
+                    android:src="@drawable/baseline_visibility_off_24"
+                    android:layout_alignTop="@+id/edt_password"
+                    android:layout_alignRight="@+id/edt_password"
+                    android:layout_alignBottom="@+id/edt_password" />
+
+                <Button
+                    android:textSize="15dp"
+                    android:textColor="@color/police"
+                    android:id="@+id/btn_login_email_log"
+                    android:background="@drawable/ripple_effect_raised"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginRight="30dp"
+                    android:layout_marginLeft="30dp"
+                    android:layout_marginTop="15dp"
+                    android:text="C'est parti !"
+                    android:textAllCaps="false"
+                    android:layout_below="@+id/edt_password"
+                    android:layout_centerHorizontal="true" />
+
+                <TextView
+                    android:textSize="15sp"
+                    android:textStyle="normal"
+                    android:textColor="@color/secondary"
+                    android:id="@+id/txt_forgot_password"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:text="Mot de passe oublié ?"
+                    android:layout_below="@+id/btn_login_email_log"
+                    android:layout_centerInParent="true" />
+
+                <Button
+                    android:textSize="15dp"
+                    android:textColor="@color/police"
+                    android:id="@+id/not_receive_email"
+                    android:background="@drawable/ripple_effect_raised"
+                    android:layout_marginRight="30dp"
+                    android:layout_marginLeft="30dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:textAllCaps="false"
+                    android:layout_marginTop="15dp"
+                    android:text="Je n'ai pas reçu le mail de vérification"
+                    android:layout_below="@+id/txt_forgot_password"
+                    android:layout_centerHorizontal="true" />
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:visibility="gone"
+                android:id="@+id/relative_number_login"
+                android:layout_below="@id/relative_base">
+
+
+                <EditText
+                    android:textSize="15sp"
+                    android:textColorHint="@color/secondary"
+                    android:textColor="@color/secondary"
+                    android:id="@+id/edt_number"
+                    android:background="@drawable/edt_background_rounded_right"
+                    android:paddingRight="5dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="50dp"
+                    android:layout_marginRight="30dp"
+                    android:paddingLeft="5dp"
+                    android:hint="06 00 00 00 00"
+                    android:layout_toRightOf="@+id/cpp"
+                    android:inputType="phone" />
+
+                <com.hbb20.CountryCodePicker
+                    android:id="@+id/cpp"
+                    android:background="@drawable/edt_background_rounded_left"
+                    android:layout_width="wrap_content"
+                    android:layout_height="50dp"
+                    android:gravity="center_vertical"
+                    app:ccpDialog_textColor="@color/police"
+                    android:layout_marginLeft="30dp"
+                    app:ccpDialog_backgroundColor="@color/fourth"
+                    app:ccp_defaultLanguage="FRENCH"
+                    app:ccp_contentColor="@color/secondary"
+                    android:layout_alignTop="@id/edt_number"
+                    android:layout_alignBottom="@id/edt_number"
+                    app:ccp_defaultNameCode="FR" />
+                <Button
+                    android:textSize="15dp"
+                    android:textColor="@color/police"
+                    android:id="@+id/btn_send_code"
+                    android:background="@drawable/ripple_effect_raised"
+                    android:layout_width="match_parent"
+                    android:layout_marginRight="30dp"
+                    android:layout_marginLeft="30dp"
+                    android:layout_height="45dp"
+                    android:layout_marginTop="15dp"
+                    android:text="Envoyer le code de vérification"
+                    android:layout_below="@id/edt_number"
+                    android:layout_centerHorizontal="true"
+                    android:textAllCaps="false" />
+                <EditText
+                    android:textSize="15sp"
+                    android:textColorHint="@color/secondary"
+                    android:textColor="@color/secondary"
+                    android:id="@+id/edt_code"
+                    android:background="@drawable/edt_background"
+                    android:paddingLeft="10dp"
+                    android:paddingRight="10dp"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_below="@id/btn_send_code"
+                    android:layout_marginLeft="30dp"
+                    android:layout_marginTop="30dp"
+                    android:layout_marginRight="30dp"
+                    android:hint="Code de vérification à 6 chiffres"
+                    android:drawableLeft="@drawable/baseline_key_24"
+                    android:drawablePadding="10dp"
+                    android:inputType="phone" />
+                <Button
+                    android:textSize="15dp"
+                    android:textColor="@color/police"
+                    android:id="@+id/btn_verify_code"
+                    android:background="@drawable/ripple_effect_raised"
+                    android:layout_width="match_parent"
+                    android:layout_marginRight="30dp"
+                    android:layout_marginLeft="30dp"
+                    android:layout_height="50dp"
+                    android:layout_marginTop="15dp"
+                    android:text="Vérifier le numéro"
+                    android:layout_below="@id/edt_code"
+                    android:layout_centerHorizontal="true"
+                    android:textAllCaps="false" />
+
+
+
+
+                <ProgressBar
+                    android:id="@+id/progress_btn_send_code"
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:layout_marginRight="15dp"
+                    android:visibility="gone"
+                    android:layout_alignTop="@id/btn_send_code"
+                    android:layout_alignRight="@id/btn_send_code"
+                    android:layout_alignBottom="@id/btn_send_code"
+                    android:indeterminateTint="@color/police_dark"
+                    android:elevation="10dp" />
+
+                <ProgressBar
+                    android:id="@+id/progress_btn_verify_code"
+                    android:layout_width="25dp"
+                    android:layout_height="25dp"
+                    android:visibility="gone"
+                    android:layout_marginRight="15dp"
+                    android:layout_alignTop="@id/btn_verify_code"
+                    android:layout_alignRight="@id/btn_verify_code"
+                    android:layout_alignBottom="@id/btn_verify_code"
+                    android:indeterminateTint="@color/police_dark"
+                    android:elevation="10dp" />
+
+
+
+            </RelativeLayout>
+
+
+        </RelativeLayout>
+
+
+
+
+
+
+
+
+    </ScrollView>
+
+    <View
+        android:id="@+id/bar"
+        android:background="@color/grey_light"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginBottom="55dp"
+        android:layout_alignParentBottom="true" />
+
+    <TextView
+        android:textSize="15sp"
+        android:textStyle="normal"
+        android:textColor="@color/secondary"
+        android:id="@+id/btn_signup"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="19dp"
+        android:text="Problèmes de connexion ?"
+        android:layout_alignParentBottom="true"
+        android:layout_centerInParent="true" />
+
+    <TextView
+        android:textSize="15sp"
+        android:textStyle="bold"
+        android:textColor="@color/primary"
+        android:id="@+id/btn_signup1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="2dp"
+        android:text="Contactez-nous"
+        android:layout_alignParentBottom="true"
+        android:layout_centerInParent="true" />
+
+
+
+
+
+
+</RelativeLayout>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

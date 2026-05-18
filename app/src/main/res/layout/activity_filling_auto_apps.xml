@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".settings.FillingAutoAppsActivity">
+
+    <ScrollView
+        android:id="@+id/scrollview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RelativeLayout
+                android:id="@+id/layout_autofill"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50dp"
+                android:background="@color/background">
+
+
+                <TextView
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/txt_autofill"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginRight="20dp"
+                    android:hint="Gérer le remplissage automatique" />
+
+
+
+                <Switch
+                    android:id="@+id/switch_autofill"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="Activer le remplissage automatique"
+                    android:paddingLeft="10dp"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_start"
+                    android:textColor="@color/police"
+                    android:layout_marginTop="5dp"
+                    android:clickable="true"
+                    android:drawableLeft="@drawable/baseline_power_settings_new_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="5dp"
+                    android:trackTint="@color/secondary"
+                    android:layout_below="@id/txt_autofill"
+                    android:thumbTint="@color/thumb_color_selector"
+                    tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+                <TextView
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/param_activate_settings"
+                    android:background="@drawable/ripple_effect_raised_dark_not_rounded"
+                    android:paddingLeft="10dp"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:drawableLeft="@drawable/baseline_settings_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="10dp"
+                    android:hint="Activer dans les paramètres"
+                    android:layout_below="@+id/switch_autofill" />
+
+                <TextView
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/param_how_use"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_end"
+                    android:paddingLeft="10dp"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:drawableLeft="@drawable/baseline_question_mark_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="10dp"
+                    android:hint="Comment l'utiliser ?"
+                    android:layout_below="@+id/param_activate_settings" />
+
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/layout_auth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50dp"
+                android:layout_below="@id/layout_autofill"
+                android:background="@color/background">
+
+
+                <TextView
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/txt_auth"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginRight="20dp"
+                    android:hint="Authentification" />
+
+                <TextView
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/param_auth_time"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_start_end"
+                    android:drawableRight="@drawable/baseline_keyboard_arrow_right_24"
+                    android:paddingLeft="10dp"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:drawableLeft="@drawable/baseline_lock_clock_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="10dp"
+                    android:layout_marginTop="5dp"
+                    android:hint="Demander le mot de passe toutes les"
+                    android:layout_below="@+id/txt_auth" />
+
+
+
+            </RelativeLayout>
+
+
+
+
+
+        </RelativeLayout>
+
+
+
+
+
+
+
+
+
+
+    </ScrollView>
+
+
+</RelativeLayout>

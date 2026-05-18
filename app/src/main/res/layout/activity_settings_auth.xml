@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".settings.SettingsAuthActivity"
+    android:background="@color/background">
+
+
+    <ScrollView
+        android:id="@+id/scrollview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:id="@+id/layout_biometrie"
+                android:minHeight="50dp"
+                android:background="@color/background">
+
+
+                <TextView
+                    android:textSize="15sp"
+                    android:gravity="center_vertical"
+                    android:textStyle="bold"
+                    android:textColorHint="@color/police"
+                    android:layout_marginTop="5dp"
+                    android:id="@+id/txt_biometrie"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginRight="20dp"
+                    android:hint="Biométrie" />
+
+                <Switch
+                    android:id="@+id/biometrie"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="Activer la biométrie"
+                    android:paddingLeft="10dp"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_start"
+                    android:textColor="@color/police"
+                    android:layout_marginTop="5dp"
+                    android:clickable="true"
+                    android:layout_below="@id/txt_biometrie"
+                    android:drawableLeft="@drawable/baseline_lock_person_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="5dp"
+                    android:trackTint="@color/secondary"
+                    android:thumbTint="@color/thumb_color_selector"
+                    tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+                <Switch
+                    android:id="@+id/fingerprint"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="Dévérouiller avec une empreintes digitales"
+                    android:paddingLeft="10dp"
+                    android:background="@drawable/ripple_effect_raised_dark_not_rounded"
+                    android:textColor="@color/police"
+                    android:clickable="true"
+                    android:layout_below="@id/biometrie"
+                    android:drawableLeft="@drawable/baseline_fingerprint_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="5dp"
+                    android:trackTint="@color/secondary"
+                    android:thumbTint="@color/thumb_color_selector"
+                    tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+                <Switch
+                    android:id="@+id/face"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="Dévérouiller avec le visage"
+                    android:layout_below="@id/fingerprint"
+                    android:clickable="true"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_end"
+                    android:textColor="@color/police"
+                    android:paddingLeft="10dp"
+                    android:drawableLeft="@drawable/baseline_face_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="5dp"
+                    android:trackTint="@color/secondary"
+                    android:thumbTint="@color/thumb_color_selector"
+                    tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+
+
+            </RelativeLayout>
+
+
+            <RelativeLayout
+                android:id="@+id/layout_change_pin"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50dp"
+                android:layout_below="@+id/layout_biometrie"
+                android:background="@color/background">
+
+
+                <TextView
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/txt_change_pin"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginRight="20dp"
+                    android:hint="Code PIN" />
+
+                <TextView
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/param_change_pin"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_start_end"
+                    android:drawableRight="@drawable/baseline_keyboard_arrow_right_24"
+                    android:paddingLeft="10dp"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:drawableLeft="@drawable/baseline_password_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="10dp"
+                    android:layout_marginTop="5dp"
+                    android:hint="Modifier mon code PIN"
+                    android:layout_below="@+id/txt_change_pin" />
+
+
+
+            </RelativeLayout>
+
+
+        </RelativeLayout>
+
+
+
+
+
+
+
+
+    </ScrollView>
+
+</RelativeLayout>

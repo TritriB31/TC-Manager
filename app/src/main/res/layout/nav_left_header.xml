@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/third"
+    android:orientation="vertical"
+    android:padding="5dp">
+
+    <ImageView
+        android:id="@+id/nav_header_logo"
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:layout_marginStart="5dp"
+        android:layout_alignParentLeft="true"
+        android:src="@drawable/yeah"/>
+
+
+
+    <TextView
+        android:id="@+id/nav_header_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_toRightOf="@id/nav_header_logo"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:layout_marginStart="30dp"
+        android:textColor="@color/police"
+        android:text="TC Manager"/>
+
+    <TextView
+        android:id="@+id/nav_header_title_2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/nav_header_title"
+        android:layout_alignLeft="@id/nav_header_title"
+        android:textSize="14sp"
+        android:textColor="@color/secondary"
+        android:text="By Tristan &amp; Chloé"/>
+
+
+
+
+
+
+</RelativeLayout>

@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".settings.SettingsNotifSecurityActivity"
+    android:background="@color/background">
+
+
+    <ScrollView
+        android:id="@+id/scrollview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+
+        <RelativeLayout
+            android:id="@+id/layout_security_data"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="50dp"
+            android:background="@color/background">
+
+
+            <View
+                android:id="@+id/space"
+                android:layout_width="match_parent"
+                android:layout_height="30dp"
+                android:layout_marginTop="5dp" />
+
+
+
+            <Switch
+                android:id="@+id/password_change"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Notifications de changement de mot de passe"
+                android:paddingLeft="10dp"
+                android:background="@drawable/ripple_effect_raised_dark_setting_start"
+                android:textColor="@color/police"
+                android:layout_marginTop="5dp"
+                android:clickable="true"
+                android:drawableLeft="@drawable/baseline_password_24"
+                android:drawableTint="@color/white"
+                android:drawablePadding="5dp"
+                android:trackTint="@color/secondary"
+                android:thumbTint="@color/thumb_color_selector"
+                android:layout_below="@id/space"
+                tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+            <Switch
+                android:id="@+id/settings_change"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Notifications de modification des paramètres"
+                android:paddingLeft="10dp"
+                android:background="@drawable/ripple_effect_raised_dark_not_rounded"
+                android:textColor="@color/police"
+                android:clickable="true"
+                android:drawableLeft="@drawable/baseline_security_24"
+                android:drawableTint="@color/white"
+                android:drawablePadding="5dp"
+                android:trackTint="@color/secondary"
+                android:thumbTint="@color/thumb_color_selector"
+                android:layout_below="@id/password_change"
+                tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+
+            <Switch
+                android:id="@+id/restore_attempt"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Notifications de tentatives de restauration"
+                android:paddingLeft="10dp"
+                android:background="@drawable/ripple_effect_raised_dark_not_rounded"
+                android:textColor="@color/police"
+                android:clickable="true"
+                android:drawableLeft="@drawable/baseline_restore_24"
+                android:drawableTint="@color/white"
+                android:drawablePadding="5dp"
+                android:trackTint="@color/secondary"
+                android:thumbTint="@color/thumb_color_selector"
+                android:layout_below="@id/settings_change"
+                tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+            <Switch
+                android:id="@+id/export_attempt"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Notifications de tentatives d'exportation"
+                android:paddingLeft="10dp"
+                android:background="@drawable/ripple_effect_raised_dark_not_rounded"
+                android:textColor="@color/police"
+                android:clickable="true"
+                android:drawableLeft="@drawable/baseline_upload_24"
+                android:drawableTint="@color/white"
+                android:drawablePadding="5dp"
+                android:trackTint="@color/secondary"
+                android:thumbTint="@color/thumb_color_selector"
+                android:layout_below="@id/restore_attempt"
+                tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+
+
+            <Switch
+                android:id="@+id/remote_data_wipe"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:text="Notifications d'effacement de données à distance"
+                android:paddingLeft="10dp"
+                android:background="@drawable/ripple_effect_raised_dark_setting_end"
+                android:textColor="@color/police"
+                android:clickable="true"
+                android:drawableLeft="@drawable/baseline_delete_forever_24"
+                android:drawableTint="@color/white"
+                android:drawablePadding="5dp"
+                android:trackTint="@color/secondary"
+                android:thumbTint="@color/thumb_color_selector"
+                android:layout_below="@id/export_attempt"
+                tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+
+
+
+        </RelativeLayout>
+
+    </ScrollView>
+
+</RelativeLayout>

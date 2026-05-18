@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="password_sort_options">
+        <item>A - Z (Alphabétique)</item>
+        <item>Z - A (Anti-alphabétique)</item>
+        <item>Date de création (plus récent en premier)</item>
+        <item>Date de création (plus ancien en premier)</item>
+        <item>Date de modification (plus récent en premier)</item>
+        <item>Date de modification (plus ancien en premier)</item>
+    </string-array>
+
+    <string-array name="service_category_options">
+        <item>Toutes</item>
+        <item>Réseaux sociaux et messagerie</item>
+        <item>Streaming et divertissement</item>
+        <item>Cloud et stockage</item>
+        <item>Banque et finance</item>
+        <item>Commerce en ligne</item>
+        <item>Éducation et apprentissage</item>
+        <item>Productivité et travail collaboratif</item>
+        <item>Voyage et mobilité</item>
+        <item>Santé et bien-être</item>
+        <item>Actualités et médias</item>
+        <item>Développement et outils pour développeurs</item>
+        <item>Autre</item>
+    </string-array>
+
+
+</resources>

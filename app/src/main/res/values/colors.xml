@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="red">#8B0000</color>
+    <color name="orange">#FF8C00</color>
+    <color name="light_green">#6EBD81</color>
+    <color name="red_dark">#990000</color>
+    <color name="blue_blue_green">#729F74</color>
+    <color name="blue_purple">#50A8EB</color>
+    <color name="blue_green">#2196F3</color>
+    <color name="yellow">#BA8E23</color>
+    <color name="blue">#2196F3</color>
+    <color name="grey_light">#6C6C6C</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="transparent">#00000000</color>
+
+
+    <color name="custom_progress_color">#DEDEDE</color>
+
+
+
+    <color name="background">#101213</color>
+    <color name="primary">#2FA94C</color>
+    <color name="secondary">#25262C</color>
+    <color name="third">#3A4143</color>
+    <color name="fourth">#3D3D3D</color>
+    <color name="popup">#303030</color>
+
+
+    <color name="nav_background_bottom">#D8EAD8</color>
+    <color name="nav_background_top">#9CAC9C</color>
+    <color name="nav_background_dark">#323232</color>
+    <color name="icon_background">#66ADCAAD</color>
+
+
+
+
+
+    <color name="blue_icon_app">#0088cc</color>
+    <color name="app_logo">#323232</color>
+
+
+
+    <color name="police">#FFFFFF</color>
+    <color name="police_dark">#000000</color>
+
+
+
+    <color name="bottom_icon_color">#323232 </color>
+    <color name="icon_color">#A8ABAE</color>
+    <color name="element_selected">#4D6C6C6C</color>
+
+
+
+
+</resources>

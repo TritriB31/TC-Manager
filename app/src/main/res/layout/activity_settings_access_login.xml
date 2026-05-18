@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".settings.SettingsAccessLoginActivity"
+    android:background="@color/background">
+
+
+    <ScrollView
+        android:id="@+id/scrollview"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scrollbars="none">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <RelativeLayout
+                android:id="@+id/layout_login"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50dp"
+                android:background="@color/background">
+
+
+                <TextView
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/txt_login"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginRight="20dp"
+                    android:hint="Connexions" />
+
+                <TextView
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/param_login_devices"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_start_end"
+                    android:drawableRight="@drawable/baseline_keyboard_arrow_right_24"
+                    android:paddingLeft="10dp"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:drawableLeft="@drawable/baseline_devices_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="10dp"
+                    android:layout_marginTop="5dp"
+                    android:hint="Gérer les appareils"
+                    android:layout_below="@+id/txt_login" />
+
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/layout_logout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50dp"
+                android:layout_below="@+id/layout_login"
+                android:background="@color/background">
+
+
+                <TextView
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/txt_logout"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginRight="20dp"
+                    android:hint="Déconnexions" />
+
+                <TextView
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/param_logout"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_start"
+                    android:paddingLeft="10dp"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:drawableLeft="@drawable/baseline_logout_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="10dp"
+                    android:layout_marginTop="5dp"
+                    android:hint="Se déconnecter"
+                    android:layout_below="@+id/txt_logout" />
+
+                <TextView
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/param_logout_all"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_end"
+                    android:paddingLeft="10dp"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:drawableLeft="@drawable/baseline_desktop_access_disabled_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="10dp"
+                    android:hint="Déconnecter tous les appareils"
+                    android:layout_below="@+id/param_logout" />
+
+
+
+            </RelativeLayout>
+
+            <RelativeLayout
+                android:id="@+id/layout_timeout_lock"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="50dp"
+                android:layout_below="@+id/layout_logout"
+                android:background="@color/background">
+
+
+                <TextView
+                    android:textSize="15sp"
+                    android:textStyle="bold"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/txt_lock"
+                    android:layout_width="match_parent"
+                    android:layout_height="30dp"
+                    android:layout_marginLeft="20dp"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginRight="20dp"
+                    android:hint="Vérouillages" />
+
+                <Switch
+                    android:id="@+id/lock_background"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:text="Vérouiller en arrière plan"
+                    android:paddingLeft="10dp"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_start"
+                    android:textColor="@color/police"
+                    android:clickable="true"
+                    android:drawableLeft="@drawable/baseline_phonelink_lock_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="5dp"
+                    android:trackTint="@color/secondary"
+                    android:thumbTint="@color/thumb_color_selector"
+                    android:layout_below="@id/txt_lock"
+                    android:layout_marginTop="5dp"
+                    tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+                <TextView
+                    android:textSize="16sp"
+                    android:textStyle="normal"
+                    android:textColorHint="@color/police"
+                    android:gravity="center_vertical"
+                    android:id="@+id/param_timeout_lock"
+                    android:background="@drawable/ripple_effect_raised_dark_setting_end"
+                    android:drawableRight="@drawable/baseline_keyboard_arrow_right_24"
+                    android:paddingLeft="10dp"
+                    android:clickable="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:drawableLeft="@drawable/baseline_lock_24"
+                    android:drawableTint="@color/white"
+                    android:drawablePadding="10dp"
+                    android:hint="Vérouillage automatique"
+                    android:layout_below="@+id/lock_background" />
+
+                <TextView
+                    android:id="@+id/timeout_lock_min"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_alignTop="@id/param_timeout_lock"
+                    android:layout_alignBottom="@id/param_timeout_lock"
+                    android:layout_alignRight="@id/param_timeout_lock"
+                    android:textSize="16sp"
+                    android:textColor="@color/police"
+                    android:gravity="center"
+                    android:layout_marginRight="25dp"
+                    android:text="5 min"/>
+
+
+
+
+
+
+
+            </RelativeLayout>
+
+        </RelativeLayout>
+
+
+
+
+
+
+
+
+
+
+    </ScrollView>
+
+</RelativeLayout>

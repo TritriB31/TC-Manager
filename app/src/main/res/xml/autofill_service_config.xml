@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<autofill-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.example.yourapp.SettingsActivity"
+    android:summary="@string/autofill_summary"
+    android:description="@string/autofill_description"
+    android:supportsInlineSuggestions="true"/>

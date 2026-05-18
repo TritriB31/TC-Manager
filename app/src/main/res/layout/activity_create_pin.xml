@@ -1,0 +1,241 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".CreatePinActivity"
+    android:background="@color/background">
+
+
+
+
+    <TextView
+        android:id="@+id/tv_create_pin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/police"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        android:text="Créer mon code PIN"
+        android:layout_marginTop="100dp"
+        android:layout_centerHorizontal="true"/>
+
+    <TextView
+        android:id="@+id/txt_create_pin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/secondary"
+        android:textStyle="bold"
+        android:layout_below="@id/tv_create_pin"
+        android:gravity="center"
+        android:layout_marginRight="30dp"
+        android:layout_marginLeft="30dp"
+        android:textSize="18sp"
+        android:text="Pour une meilleure sécurité, veuillez créer un code PIN à 4 chiffres."
+        android:layout_marginTop="10dp"
+        android:layout_centerHorizontal="true"/>
+
+    <RelativeLayout
+        android:id="@+id/pin_indicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/tv_create_pin"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp">
+
+        <RadioButton
+            android:id="@+id/pin_1"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/secondary"
+            android:checked="false"/>
+
+        <RadioButton
+            android:id="@+id/pin_2"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@id/pin_1"
+            android:buttonTint="@color/secondary"
+            android:checked="false"/>
+
+        <RadioButton
+            android:id="@+id/pin_3"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@id/pin_2"
+            android:buttonTint="@color/secondary"
+            android:checked="false"/>
+
+        <RadioButton
+            android:id="@+id/pin_4"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toRightOf="@id/pin_3"
+            android:buttonTint="@color/secondary"
+            android:checked="false"/>
+
+    </RelativeLayout>
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginRight="20dp"
+        android:layout_marginLeft="20dp"
+        android:layout_marginBottom="45dp"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <Button
+                android:id="@+id/btn_1"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:background="@drawable/ripple_effect_raised"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:text="1"/>
+
+            <Button
+                android:id="@+id/btn_2"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:background="@drawable/ripple_effect_raised"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:text="2"/>
+
+            <Button
+                android:id="@+id/btn_3"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:background="@drawable/ripple_effect_raised"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:text="3"/>
+
+
+
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <Button
+                android:id="@+id/btn_4"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:background="@drawable/ripple_effect_raised"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:text="4"/>
+
+            <Button
+                android:id="@+id/btn_5"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:background="@drawable/ripple_effect_raised"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:text="5"/>
+
+            <Button
+                android:id="@+id/btn_6"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:background="@drawable/ripple_effect_raised"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:text="6"/>
+
+
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <Button
+                android:id="@+id/btn_7"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:background="@drawable/ripple_effect_raised"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:text="7"/>
+
+            <Button
+                android:id="@+id/btn_8"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:background="@drawable/ripple_effect_raised"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:text="8"/>
+
+            <Button
+                android:id="@+id/btn_9"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:background="@drawable/ripple_effect_raised"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:text="9"/>
+
+
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:weightSum="3">
+
+            <ImageView
+                android:id="@+id/btn_fingerprint"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:visibility="invisible"/>
+
+            <Button
+                android:id="@+id/btn_0"
+                android:layout_width="0dp"
+                android:layout_height="60dp"
+                android:background="@drawable/ripple_effect_raised"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:text="0"/>
+
+            <ImageView
+                android:id="@+id/btn_backspace"
+                android:layout_width="0dp"
+                android:layout_height="40dp"
+                android:layout_gravity="center"
+                android:layout_weight="1"
+                android:layout_margin="5dp"
+                android:src="@drawable/baseline_backspace_24"/>
+        </LinearLayout>
+    </LinearLayout>
+</RelativeLayout>
